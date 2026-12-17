@@ -1,4 +1,4 @@
-# 折页 · ChatGPT 助手
+# 折鸢助手
 
 让 ChatGPT 在电脑上整理资料，你可以先去吃饭。想看看它忙到哪了，或者临时补一句「顺便做成表格吧」，掏出手机就行。
 
@@ -10,4 +10,4 @@
 
 ---
 
-折页是独立开发的第三方工具，非 OpenAI 官方产品。　[查看更新记录](https://github.com/TiAmofuture/chatgpt-assistant-releases/releases)
+折鸢助手是独立开发的第三方工具，非 OpenAI 官方产品。　[查看更新记录](https://github.com/TiAmofuture/chatgpt-assistant-releases/releases)
